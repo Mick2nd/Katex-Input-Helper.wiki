@@ -9,4 +9,5 @@
    1. [Configuration](configuration)
    1. [Additional Information](additional-information)
 1. [Using the Sidebars to Get Formula Snippets Templates](sidebars)
+1. [The Custom Equations Dialog](custom-equations)
 
