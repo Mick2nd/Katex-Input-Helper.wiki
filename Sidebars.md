@@ -14,9 +14,9 @@ Left Panel, Right Panel
 
 <table><tr>
 <td valign="top">
-<img width="176" alt="Left-Panel" src="/user-attachments/assets/d4c924c0-8d17-4f6b-a92e-155bea0a613f" />
+<img width="176" alt="Left-Panel" src="images/Left-Panel.png" />
 </td>
 <td valign="top">
-<img width="191" alt="Right-Panel" src="/user-attachments/assets/602cc8b9-31b0-4d95-bd83-5adb6bf747b3" />
+<img width="191" alt="Right-Panel" src="images/Right-Panel.png" />
 </td>
 </tr></table>
