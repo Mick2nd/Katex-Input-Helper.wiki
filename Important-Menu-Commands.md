@@ -28,17 +28,17 @@ Additional Dialogs.
 ### Characters
 Fraktur, Character Set collection
 
-<img width="185" alt="Fraktur" src="/user-attachments/assets/f3e99d38-ae43-437a-915a-2e8e206a4c05" />
+<img width="185" alt="Fraktur" src="images/Fraktur.png" />
 
-<img width="398" alt="Summarized Characters" src="/user-attachments/assets/0aa9a4fa-eb86-4bfa-852d-b8cdcc142a65" />
+<img width="398" alt="Summarized Characters" src="images/Summarized-Characters.png" />
 
 ### Special Formulae
 Chemical formulae, Commutative Diagrams
 
-<img width="195" alt="Commutative-Diagrams" src="/user-attachments/assets/8d68234a-240f-47b2-b284-065d94a5e655" />
+<img width="195" alt="Commutative-Diagrams" src="images/Commutative-Diagrams.png" />
 
-<img width="191" alt="Chemical-Formulae" src="/user-attachments/assets/0180848f-088f-47e0-92e3-7808251b6021" />
+<img width="191" alt="Chemical-Formulae" src="images/Chemical-Formulae.png" />
 
 ### Matrix dialog
 
-<img width="326" alt="Matrix" src="/user-attachments/assets/293edac4-81f6-45e6-8303-365ed34b10f0" />
+<img width="326" alt="Matrix" src="images/Matrix.png" />
