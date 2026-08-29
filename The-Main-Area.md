@@ -6,4 +6,4 @@ The editor area is the text editor window where You can edit, delete and insert 
 In the **Preview** area You can see the rendered result of these efforts.
 
 ## Screen Shot
-<img width="1139" alt="Katex-Input-Helper-Complete" src="../images/Katex-Input-Helper-Complete.png" />
+<img width="1139" alt="Katex-Input-Helper-Complete" src="images/Katex-Input-Helper-Complete.png" />
