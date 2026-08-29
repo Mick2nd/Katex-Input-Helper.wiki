@@ -12,6 +12,10 @@ You have 3 options to invoke the Formula Editor:
 * Using the _Ctrl-Shift-K_ keyboard shortcut.
 * Pressing the toolbar button with the square root icon.
 
+## Joplin Note Editor with Selected Math
+
+<img width="436" alt="Joplin Note Editor" src="images/Joplin-Note-Editor.png"></img> 
+
 ## Leaving the Formula Editor
 * Leaving the Formula Editor by pressing _Okay_ returns the edited content to the Joplin note editor and replaces the original selected content.
 * Leaving the Formula Editor by pressing _Cancel_ closes the Formula Editor without changing anything.
