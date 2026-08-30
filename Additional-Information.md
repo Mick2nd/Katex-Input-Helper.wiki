@@ -15,4 +15,11 @@ Additional Information stems from two menus:
 <img width="677" alt="Version-Information" src="images/Version-Information.png" />
 
 ### Event Viewer
+The _Event Viewer_ displays run-time information of the _Formula Editor_:
+
+* Logging information
+* Messages displayed during run-time in the **Messager**
+
+The severity of the Logging messages can be configured in the plug-in's setting screen.
+
 <img width="901" alt="Event-Viewer" src="images/Event-Viewer.png" />
