@@ -44,4 +44,22 @@ The categories tree consists of _Folders_ and _Categories_. The folders are supe
 1. Select **Cut & Paste**.
 1. To check the result, select the target Category.
 
+#### Add a Formula
 
+1. Select the target Category.
+1. Select a formula in the editor field (This can be done before invoking the _Custom Equations_ dialog).
+1. Press the _Add_ button.
+1. The formula appears in the formula list.
+1. Fill in the _Title_ field and press Enter.
+
+#### Remove Formula(e)
+
+1. Select the target Category.
+1. Select one or more formula(e).
+1. Press the _Remove_ button.
+
+#### Recall a Formula
+
+1. Select the target position in the editor field.
+1. Select the source Category.
+1. Press the _Formula_ field of the desired formula row.
