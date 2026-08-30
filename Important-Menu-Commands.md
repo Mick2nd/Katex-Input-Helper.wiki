@@ -40,5 +40,10 @@ Chemical formulae, Commutative Diagrams
 <img width="191" alt="Chemical-Formulae" src="images/Chemical-Formulae.png" />
 
 ### Matrix dialog
-
 <img width="326" alt="Matrix" src="images/Matrix.png" />
+
+### Unicode dialog
+<img width="677" alt="Unicode" src="images/Unicode.png" />
+
+### Sample Equations
+<img width="371" alt="Equations" src="images/Equations.png" />
