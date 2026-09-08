@@ -4,7 +4,11 @@ This dialog is meant to maintain and use Your own formula collection.
 ## Screen Shots
 The complete dialog.
 
+<figure>
 <img width="678" alt="Custom-Equations" src="desktop/images/Custom-Equations.png" />
+<br/>
+<figcaption>Custom Equations Dialog</figcaption>
+</figure>
 
 ## Usage Instructions
 ### General Hints
