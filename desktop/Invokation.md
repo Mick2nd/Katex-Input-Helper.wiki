@@ -14,7 +14,7 @@ You have 3 options to invoke the Formula Editor:
 
 ## Joplin Note Editor with Selected Math
 
-<img width="436" alt="Joplin Note Editor" src="images/Joplin-Note-Editor.png"></img> 
+<img width="436" alt="Joplin Note Editor" src="desktop/images/Joplin-Note-Editor.png"></img> 
 
 ## Leaving the Formula Editor
 * Leaving the Formula Editor by pressing _Okay_ returns the edited content to the Joplin note editor and replaces the original selected content.

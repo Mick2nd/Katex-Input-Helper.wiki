@@ -14,9 +14,9 @@ Left Panel, Right Panel
 
 <table><tr>
 <td valign="top">
-<img width="176" alt="Left-Panel" src="images/Left-Panel.png" />
+<img width="176" alt="Left-Panel" src="desktop/images/Left-Panel.png" />
 </td>
 <td valign="top">
-<img width="191" alt="Right-Panel" src="images/Right-Panel.png" />
+<img width="191" alt="Right-Panel" src="desktop/images/Right-Panel.png" />
 </td>
 </tr></table>

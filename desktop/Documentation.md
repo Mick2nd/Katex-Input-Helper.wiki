@@ -8,4 +8,4 @@ There are several menu commands on the _View Menu_ which invoke documenting cont
 
 **The View Menu**
 
-<img alt="View Menu" src="images/View-Menu.png" width="242"></img>
+<img alt="View Menu" src="desktop/images/View-Menu.png" width="242"></img>
