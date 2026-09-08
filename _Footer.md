@@ -1,1 +1,1 @@
-**Formula Editor** User's Guide
+Wiki Home Page

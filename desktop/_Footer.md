@@ -1,0 +1,1 @@
+**Formula Editor** User's Guide for Desktop
