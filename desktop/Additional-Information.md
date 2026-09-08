@@ -12,7 +12,7 @@ Additional Information stems from two menus:
 <img width="900" alt="Resources" src="desktop/images/Resources.png" />
 
 ### Version History
-<img width="677" alt="Version-Information" src="images/Version-Information.png" />
+<img width="677" alt="Version-Information" src="./images/Version-Information.png" />
 
 ### Event Viewer
 The _Event Viewer_ displays run-time information of the _Formula Editor_:
