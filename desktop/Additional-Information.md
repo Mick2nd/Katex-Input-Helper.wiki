@@ -9,7 +9,7 @@ Additional Information stems from two menus:
 ## Screen Shots
 
 ### Language Resources
-<img width="900" alt="Resources" src="images/Resources.png" />
+<img width="900" alt="Resources" src="desktop/images/Resources.png" />
 
 ### Version History
 <img width="677" alt="Version-Information" src="images/Version-Information.png" />
