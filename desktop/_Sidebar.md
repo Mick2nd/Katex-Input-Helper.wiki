@@ -1,7 +1,7 @@
 # Navigation Bar
 ## [User's Guide](User's-Guide)
 1. [Installation](installation)
-1. [Enter and Leave the Formula Editor](invokation)
+1. [Enter and Leave the Formula Editor](invocation)
 1. [The Main Area](the-main-area)
 1. [The Main Menu Bar](main-menu)
    1. [Important Menu Commands to Get Formula Content](important-menu-commands)

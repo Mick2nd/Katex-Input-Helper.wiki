@@ -5,7 +5,7 @@ The usage of the plug-in is executed in 3 steps
 1. In the appearing Formula Editor screen process the formula.
 1. Finally leave the Editor by pressing _Okay_ or _Cancel_.
 
-## Invokation
+## Invocation
 You have 3 options to invoke the Formula Editor:
 
 * As menu command from the _Tools_ menu.
