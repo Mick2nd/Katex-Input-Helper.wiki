@@ -5,14 +5,14 @@ The usage of the plug-in is executed in 3 steps
 1. In the appearing Formula Editor screen process the formula.
 1. Finally leave the Editor by pressing _Okay_ or _Cancel_.
 
-## Invokation
+## Invocation
 With the mobile variant You have only one option to invoke the Formula Editor:
 
 Pressing the toolbar button with the square root icon.
 
 ## Joplin Note Editor with Selected Math
 
-<img width="353" alt="Joplin Note Editor" src="mobile/images/Joplin-Note-Editor.png"></img> 
+<img width="353" alt="Joplin Note Editor" src="mobile/images/Joplin-Note-Editor.jpg"></img> 
 
 ## Leaving the Formula Editor
 * Leaving the Formula Editor by pressing _Okay_ returns the edited content to the Joplin note editor and replaces the original selected content.
