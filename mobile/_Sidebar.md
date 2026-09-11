@@ -8,8 +8,6 @@
    1. [Load and Save](file-for-mobile)
    1. [Documentation Links](documentation-for-mobile)
    1. [Configuration](configuration-for-mobile)
-<!--
-   1. [Additional Information](additional-information)
-1. [Using the Sidebars to Get Formula Snippets or Templates](sidebars)
-1. [The Custom Equations Dialog](custom-equations)
--->
+   1. [Additional Information](additional-information-for-mobile)
+1. [Using the Sidebars to Get Formula Snippets or Templates](sidebars-for-mobile)
+1. [The Custom Equations Dialog](custom-equations-for-mobile)

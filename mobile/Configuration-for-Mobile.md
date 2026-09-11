@@ -10,7 +10,7 @@ The _Options Menu_ contains three commands to invoke configuration settings:
 
 ## The Configuration Dialogs
 
-Attention! The Configuration Dialogs are modal. They can only be left by clicking on a _Close_ button.
+Attention! The Configuration Dialogs are modal. They can only be left by clicking on the appropriate _Close_ button.
 
 <table><tr>
 <td valign="top">
